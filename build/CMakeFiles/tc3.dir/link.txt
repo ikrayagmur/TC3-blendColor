@@ -1,0 +1,1 @@
+/usr/bin/cc    CMakeFiles/tc3.dir/src/main.c.o  -o tc3  -lglfw3 -lGLESv2 -lm -ldl -lpthread 

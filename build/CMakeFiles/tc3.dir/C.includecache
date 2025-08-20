@@ -1,0 +1,18 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/ikra/tc3/src/main.c
+stdio.h
+-
+stdlib.h
+-
+GLES2/gl2.h
+-
+GLFW/glfw3.h
+-
+
